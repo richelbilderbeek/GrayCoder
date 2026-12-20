@@ -8,5 +8,4 @@ GrayCoder is one of [Richèl Bilderbeek's tools](https://richelbilderbeek.github
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/GrayCoder)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
